@@ -1,7 +1,7 @@
 # game_engine.py
 import time
 from models import UserProfile, GameResult
-from question_bank import MathQuestionBank
+from question_bank import MathQuestionBank, GKQuestionBank, MCQQuestionBank, MixedQuestionBank
 from timer import QuestionTimer, GameTimer
 from ui import UI
 
@@ -38,6 +38,13 @@ class GameEngine:
 
         if cat == 'math':
             return MathQuestionBank(self.user.age)
+        elif cat == 'gk':
+            return GKQuestionBank()
+        elif cat == 'mcq':
+            return MCQQuestionBank()
+        else:  # mixed
+            return MixedQuestionBank(self.user.age)
+
 
     def _maybe_decrease_q_time(self):
         if self.decrease_interval is None:

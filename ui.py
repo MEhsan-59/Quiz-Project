@@ -2,6 +2,7 @@
 
 from models import UserProfile, GameResult, Question
 
+
 class UI:
     @staticmethod
     def _line(char="═", width=45):
@@ -20,10 +21,8 @@ class UI:
         print("  Math ")
         UI._line("─")
 
-
     @staticmethod
     def get_user_profile() -> UserProfile:
-
         print("\n  Enter Your Details")
         UI._line("─")
 
@@ -42,7 +41,7 @@ class UI:
             except ValueError:
                 print("  Age must be a number!")
 
-        print("\n  🎯  Select Mode:")
+        print("\n  Select Mode:")
         print("  1.  Easy    — 10 sec per question")
         print("  2.  Medium  —  6 sec per question")
         print("  3.  Hard    —  3 sec per question")
@@ -53,9 +52,9 @@ class UI:
             if ch in MODES:
                 mode = MODES[ch]
                 break
-            print("  ⚠️  Enter 1, 2 or 3!")
+            print("    Enter 1, 2 or 3!")
 
-        print("\n  ⏱️   Select Game Duration:")
+        print("\n   Select Game Duration:")
         print("  1.  3 Minutes")
         print("  2.  5 Minutes")
         print("  3.  Unlimited")
@@ -66,10 +65,13 @@ class UI:
             if ch in DURATIONS:
                 duration = DURATIONS[ch]
                 break
-            print("  ⚠️  Enter 1, 2 or 3!")
+            print("   Enter 1, 2 or 3!")
 
-        print("\n  📚  Select Category:")
+        print("\n   Select Category:")
         print("  1.  Math")
+        print("  2.  General Knowledge (GK)")
+        print("  3.  MCQ")
+        print("  4.  Mixed  (all categories random)")
 
         CATEGORIES = {'1': 'math', '2': 'gk', '3': 'mcq', '4': 'mixed'}
         while True:
@@ -77,17 +79,17 @@ class UI:
             if ch in CATEGORIES:
                 category = CATEGORIES[ch]
                 break
-            print(" Enter 1, 2, 3 or 4!")
+            print("   Enter 1, 2, 3 or 4!")
 
         profile          = UserProfile(name=name, age=age, mode=mode, duration=duration)
         profile.category = category
         return profile
 
+
     @staticmethod
     def show_question(question: Question):
         print(f"\n  ❓  {question.text}\n")
 
-        
         if question.category == 'mcq' and question.options:
             for i, opt in enumerate(question.options, 1):
                 print(f"  {i}.  {opt}")
@@ -132,4 +134,4 @@ class UI:
             ch = input("\n  🔄  Play again? (y / n) : ").strip().lower()
             if ch in ('y', 'n'):
                 return ch == 'y'
-            print("  ⚠️  Enter y or n!")
+            print("  Enter y or n!")
