@@ -4,15 +4,20 @@ from ui import UI
 from game_engine import GameEngine
 from database import DatabaseConnection
 from score_repository import ScoreRepository
+from history_ui import HistoryUI
+
 
 def main():
     db   = DatabaseConnection()
     repo = ScoreRepository(db)
+    hist = HistoryUI()
+
     UI.show_welcome()
 
     while True:
         print("\n  ── Main Menu ─────────────────────")
         print("  1.  Play Game")
+        print("  2.  History & Leaderboard ")
         print("  q.  Quit")
         print("  ──────────────────────────────────")
 
@@ -31,6 +36,9 @@ def main():
 
             if not UI.ask_replay():
                 continue
+
+        elif ch == '2':
+            hist.menu()
 
         elif ch == 'q':
             print("\n  Thanks for playing! Goodbye! 👋\n")
