@@ -1,0 +1,127 @@
+{
+  "gk": [
+    {"question": "What is the capital of Pakistan?",            "answer": "islamabad"},
+    {"question": "What is the capital of France?",              "answer": "paris"},
+    {"question": "What is the largest ocean?",                  "answer": "pacific"},
+    {"question": "How many days are in a week?",                "answer": "7"},
+    {"question": "How many months are in a year?",              "answer": "12"},
+    {"question": "How many hours are in a day?",                "answer": "24"},
+    {"question": "How many minutes are in an hour?",            "answer": "60"},
+    {"question": "How many seconds are in a minute?",           "answer": "60"},
+    {"question": "What is the largest planet in solar system?", "answer": "jupiter"},
+    {"question": "What is the smallest planet in solar system?","answer": "mercury"},
+    {"question": "How many continents are on Earth?",           "answer": "7"},
+    {"question": "How many sides does a triangle have?",        "answer": "3"},
+    {"question": "How many sides does a square have?",          "answer": "4"},
+    {"question": "What is the boiling point of water (C)?",     "answer": "100"},
+    {"question": "What is the freezing point of water (C)?",    "answer": "0"},
+    {"question": "How many colors are in a rainbow?",           "answer": "7"},
+    {"question": "How many legs does a spider have?",           "answer": "8"},
+    {"question": "How many legs does an insect have?",          "answer": "6"},
+    {"question": "What is the national language of Pakistan?",  "answer": "urdu"},
+    {"question": "How many players are in a cricket team?",     "answer": "11"}
+  ],
+  "mcq": [
+    {
+      "question": "Which planet is closest to the Sun?",
+      "options": ["Earth", "Mercury", "Venus", "Mars"],
+      "answer": "Mercury"
+    },
+    {
+      "question": "What is the largest animal on Earth?",
+      "options": ["Elephant", "Giraffe", "Blue Whale", "Shark"],
+      "answer": "Blue Whale"
+    },
+    {
+      "question": "Which gas do plants absorb from the air?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+      "answer": "Carbon Dioxide"
+    },
+    {
+      "question": "How many bones are in the human body?",
+      "options": ["206", "196", "216", "186"],
+      "answer": "206"
+    },
+    {
+      "question": "Which country has the largest population?",
+      "options": ["USA", "India", "China", "Russia"],
+      "answer": "India"
+    },
+    {
+      "question": "What is the speed of light (approx)?",
+      "options": ["200,000 km/s", "300,000 km/s", "400,000 km/s", "100,000 km/s"],
+      "answer": "300,000 km/s"
+    },
+    {
+
+      "question": "Which is the longest river in the world?",
+      "options": ["Amazon", "Yangtze", "Nile", "Ganges"],
+      "answer": "Nile"
+    },
+    {
+      "question": "What is the hardest natural substance on Earth?",
+      "options": ["Gold", "Iron", "Diamond", "Platinum"],
+      "answer": "Diamond"
+    },
+    {
+      "question": "How many teeth does an adult human have?",
+      "options": ["28", "30", "32", "34"],
+      "answer": "32"
+    },
+    {
+      "question": "Which organ pumps blood in the human body?",
+      "options": ["Brain", "Lungs", "Liver", "Heart"],
+      "answer": "Heart"
+    },
+    {
+      "question": "What is the currency of Pakistan?",
+      "options": ["Dollar", "Rupee", "Pound", "Riyal"],
+      "answer": "Rupee"
+    },
+    {
+      "question": "Which is the tallest mountain in the world?",
+      "options": ["K2", "Mount Everest", "Nanga Parbat", "Karakoram"],
+      "answer": "Mount Everest"
+    },
+    {
+      "question": "How many players are in a football team?",
+      "options": ["9", "10", "11", "12"],
+      "answer": "11"
+    },
+    {
+      "question": "What does CPU stand for?",
+      "options": ["Central Processing Unit","Computer Personal Unit","Central Program Unit","Core Processing Unit"],
+      "answer": "Central Processing Unit"
+    },
+    {
+      "question": "Which is the national bird of Pakistan?",
+      "options": ["Eagle", "Peacock", "Chukar Partridge", "Parrot"],
+      "answer": "Chukar Partridge"
+    },
+    {
+      "question": "How many zeros are in one million?",
+      "options": ["4", "5", "6", "7"],
+      "answer": "6"
+    },
+    {
+      "question": "What is H2O?",
+      "options": ["Salt", "Sugar", "Water", "Oxygen"],
+      "answer": "Water"
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Saturn", "Jupiter", "Mars"],
+      "answer": "Mars"
+    },
+    {
+      "question": "How many hours are in 2 days?",
+      "options": ["36", "48", "24", "72"],
+      "answer": "48"
+    },
+    {
+      "question": "What is the square root of 144?",
+      "options": ["11", "12", "13", "14"],
+      "answer": "12"
+    }
+  ]
+}
